@@ -1,3 +1,4 @@
+# My Amazing Project
 "Hello, git!"
 
 ## Author
